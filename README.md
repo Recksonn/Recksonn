@@ -1,4 +1,4 @@
-## Hi there 👋
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=&size=26&pause=1000&color=2129F7&width=435&lines=Hi+there%2C+i'm+Reckson" alt="Typing SVG" /></a>
 
 <!--
 **Recksonn/Recksonn** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
